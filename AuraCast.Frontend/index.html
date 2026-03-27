@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>AuraCast - Consulta de Clima</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cartao">
+        <h1>🌤️ AuraCast</h1>
+        <p>Acesse o clima em tempo real</p>
+
+        <div class="busca-container">
+            <input type="text" id="inputCidade" class="input-cidade" placeholder="🔍 Digite a cidade..."
+                oninput="filtrarCidades()" autocomplete="off">
+            <div id="caixaSugestoes" class="sugestoes-box"></div>
+        </div>
+
+        <button class="btn-buscar" onclick="buscarClima()">Ver Clima</button>
+        <button class="btn-localizacao" onclick="buscarPorLocalizacao()">📍 Usar minha localização atual</button>
+
+        <div id="resultado" class="resultado-box"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
